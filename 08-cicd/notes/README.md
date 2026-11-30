@@ -13,3 +13,5 @@
     1. Faster Delivery - through the help of automating the integration and deployment process , this helps us deliver new features more quickly
     2. Improved Quality - by continuously testing  and integrating code we can catch bugs early improving the overall quality of the software.
     3. Better collaboration - everyone's work is integrated frequently , so there are fewer conflicts and better communication amongst teams.  
+
+- In essence CI/CD helps us build, test and deliver software more efficiently and reliably. 
